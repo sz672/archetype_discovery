@@ -1,0 +1,18 @@
+{
+  "grid_size": 100,
+  "k": 10,
+  "round_digits": 12,
+  "n_grid_points": 10000,
+  "n_unique_phi": 921,
+  "weighted_sse": 0.000578821121501218,
+  "output_files": {
+    "simulation_3d": "codes/Figures/example1/simulation_3d.png",
+    "simulation_top_view": "codes/Figures/example1/simulation_top_view.png",
+    "simulation_sorted": "codes/Figures/example1/simulation_sorted.png",
+    "simulation_top_view_sorted": "codes/Figures/example1/simulation_top_view_sorted.png",
+    "simulation_3d_top_view": "codes/Figures/example1/simulation_3d_top_view.png",
+    "simulation_cluster_mass": "codes/Figures/example1/simulation_cluster_mass.png",
+    "simulation_cluster_variance_bubble": "codes/Figures/example1/simulation_cluster_variance_bubble.png",
+    "simulation_cluster_mass_txt": "codes/Figures/example1/simulation_cluster_mass.txt"
+  }
+}

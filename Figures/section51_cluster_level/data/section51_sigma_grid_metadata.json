@@ -1,0 +1,23 @@
+{
+  "grid_size": 300,
+  "k": 10,
+  "round_digits": 12,
+  "n_grid_points": 90000,
+  "n_unique_phi": 7401,
+  "sigma2_lower_bound": 0.7476063863220749,
+  "sigma_grid": [
+    0.0002,
+    0.0003,
+    0.0005,
+    0.0008,
+    0.001,
+    0.0012,
+    0.0015,
+    0.002
+  ],
+  "representative_sigma2": 0.001,
+  "cache_files": {
+    "arrays": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data/section51_sigma_grid_cache.npz",
+    "summary": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data/section51_sigma_grid_summary.csv"
+  }
+}

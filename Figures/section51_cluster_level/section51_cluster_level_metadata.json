@@ -1,0 +1,29 @@
+{
+  "grid_size": 300,
+  "k": 10,
+  "round_digits": 12,
+  "representative_sigma2": 0.001,
+  "sigma_grid": [
+    0.0002,
+    0.0003,
+    0.0005,
+    0.0008,
+    0.001,
+    0.0012,
+    0.0015,
+    0.002
+  ],
+  "used_cached_data": true,
+  "cache_dir": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data",
+  "cache_files": {
+    "arrays": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data/section51_sigma_grid_cache.npz",
+    "summary": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data/section51_sigma_grid_summary.csv",
+    "metadata": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/data/section51_sigma_grid_metadata.json"
+  },
+  "output_files": {
+    "theorem5_3d": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/outputs/section51_theorem5_3d.png",
+    "reference": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/outputs/section51_reference.png",
+    "comparison": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/outputs/section51_standard_vs_theorem5.png",
+    "cluster_path": "/Users/J.J./Dropbox/3rd year/codes/Figures/section51_cluster_level/outputs/section51_cluster_path.png"
+  }
+}

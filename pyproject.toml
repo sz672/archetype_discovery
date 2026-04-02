@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cate-abstention"
+version = "0.1.0"
+description = "Reusable plotting and dynamic-programming utilities for CATE partitioning and abstention experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+accelerated = ["numba>=0.60"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+package-dir = {"" = "modules"}
+
+[tool.setuptools.packages.find]
+where = ["modules"]
+include = ["cate_abstention*"]

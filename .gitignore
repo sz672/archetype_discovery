@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+.mpl-cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.so
+*.nbi
+*.nbc
+

@@ -1,0 +1,13 @@
+============================================================
+Section 5.1 — DP k-means via Bruce (1965)
+Algorithm: weighted 1D dynamic programming partition
+Objective: sum p_i (phi_i - mu_k)^2 on unique sorted values
+============================================================
+
+--- Example 1 (simulation) ---
+  |X|      = 10,000
+  N        = 921
+  K        = 10
+  Oracle loss = 0.000579
+  runtime  = 0.1364 s
+

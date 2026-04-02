@@ -1,0 +1,37 @@
+{
+  "output_root": "codes/Figures",
+  "outputs": {
+    "example1": {
+      "simulation_3d": "codes/Figures/example1/simulation_3d.png",
+      "simulation_top_view": "codes/Figures/example1/simulation_top_view.png",
+      "simulation_sorted": "codes/Figures/example1/simulation_sorted.png",
+      "simulation_top_view_sorted": "codes/Figures/example1/simulation_top_view_sorted.png",
+      "simulation_3d_top_view": "codes/Figures/example1/simulation_3d_top_view.png",
+      "simulation_cluster_mass": "codes/Figures/example1/simulation_cluster_mass.png",
+      "simulation_cluster_mass_txt": "codes/Figures/example1/simulation_cluster_mass.txt"
+    },
+    "theorem5": {
+      "theorem5_3d": "codes/Figures/theorem5/simulation_true_phi_theorem5_k10_3d.png",
+      "theorem5_reference": "codes/Figures/theorem5/simulation_true_phi_theorem5_reference.png",
+      "standard_vs_theorem5": "codes/Figures/theorem5/simulation_true_phi_theorem5_standard_vs_new_comparison.png",
+      "units_csv": "codes/Figures/theorem5/simulation_true_phi_theorem5_units.csv",
+      "standard_clusters_csv": "codes/Figures/theorem5/simulation_true_phi_standard_k10_clusters.csv",
+      "theorem5_clusters_csv": "codes/Figures/theorem5/simulation_true_phi_theorem5_clusters.csv"
+    },
+    "sigma_transition": {
+      "reference_plot": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_reference.png",
+      "comparison_plot": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_comparison.png",
+      "sigma_curve_plot": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_curve.png",
+      "theorem5_3d_plot": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_3d.png",
+      "sigma_grid_csv": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_grid.csv",
+      "clusters_csv": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_clusters.csv",
+      "units_csv": "codes/Figures/sigma_transition/simulation_true_phi_theorem5_sigma_transition_units.csv"
+    },
+    "sigma_cluster_path": {
+      "cluster_path_plot": "codes/Figures/sigma_cluster_path/simulation_true_phi_theorem5_sigma_cluster_path.png",
+      "comparison_plot": "codes/Figures/sigma_cluster_path/simulation_true_phi_theorem5_sigma_cluster_path_comparison.png",
+      "sigma_grid_csv": "codes/Figures/sigma_cluster_path/simulation_true_phi_theorem5_sigma_cluster_path_grid.csv",
+      "units_csv": "codes/Figures/sigma_cluster_path/simulation_true_phi_theorem5_sigma_cluster_path_units.csv"
+    }
+  }
+}

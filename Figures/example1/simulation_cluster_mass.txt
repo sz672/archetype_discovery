@@ -1,0 +1,27 @@
+Simulation cluster-mass summary
+========================================
+Cluster 1: share=0.066800, center=0.206298
+Cluster 2: share=0.099200, center=0.293749
+Cluster 3: share=0.139200, center=0.370121
+Cluster 4: share=0.130800, center=0.442026
+Cluster 5: share=0.113200, center=0.517742
+Cluster 6: share=0.107200, center=0.597364
+Cluster 7: share=0.096400, center=0.681758
+Cluster 8: share=0.090400, center=0.769639
+Cluster 9: share=0.083600, center=0.861652
+Cluster 10: share=0.073200, center=0.953942
+
+Largest-mass cluster: 3 (share=0.139200)
+Smallest-mass cluster: 1 (share=0.066800)
+
+Ranking (highest to lowest share)
+1. Cluster 3: 0.139200
+2. Cluster 4: 0.130800
+3. Cluster 5: 0.113200
+4. Cluster 6: 0.107200
+5. Cluster 2: 0.099200
+6. Cluster 7: 0.096400
+7. Cluster 8: 0.090400
+8. Cluster 9: 0.083600
+9. Cluster 10: 0.073200
+10. Cluster 1: 0.066800
